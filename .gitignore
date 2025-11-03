@@ -1,1 +1,2 @@
-# .env.local\n.env.local
+# Ignore .env.local
+.env.local
